@@ -1,0 +1,24 @@
+{
+  "ports": [
+    "/dev/ttyACM0",
+    "/dev/ttyACM1",
+    "/dev/ttyACM2",
+    "/dev/ttyACM3"
+  ],
+  "interval": 2,
+  "zeh100_address": 1,
+  "warmup_seconds": {
+    "ZCE04B": 180,
+    "ZPHS01B": 180,
+    "ZPHS01C": 180,
+    "ZEH100": 180
+  },
+  "zphs01c_channel": "ch2o",
+  "zeh100_scales": {
+    "H2": null,
+    "VOC": null
+  },
+  "port_models": {},
+  "raw_logging": true,
+  "font_family": "auto"
+}

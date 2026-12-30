@@ -1,0 +1,31 @@
+{
+  "sdk_root": "~/nfs/thermoeye/TmSDK",
+  "sdk_python_dirs": [],
+  "sdk_library_dirs": [],
+  "dx_root": "~/nfs/dx-all-suite/dx-runtime",
+  "dx_service": true,
+  "model": "~/nfs/dx-all-suite/workspace/res/models/models-2_5_0/yolov5-s_640x640.dxnn",
+  "seg_model": "~/nfs/dx-all-suite/workspace/res/models/models-2_5_0/deeplabv3plus_mobilenetv1_512x512.dxnn",
+  "camera_name": "TMC256B",
+  "camera_port": "",
+  "camera_usb_vid": "28e9",
+  "camera_usb_pid": "256b",
+  "capture_width": 256,
+  "capture_height": 192,
+  "raw_layout": "wh",
+  "score": 0.5,
+  "iou": 0.4,
+  "detector_output": "yolov5_decoded",
+  "detector_normalization": "auto",
+  "seg_normalization": "auto",
+  "seg_output_layout": "auto",
+  "seg_person_class": 15,
+  "mask_min_pixels": 20,
+  "mask_erosion": 1,
+  "allow_box_fallback": false,
+  "invalid_raw_values": [
+    0,
+    65535
+  ],
+  "log_interval_seconds": 1
+}

@@ -1,0 +1,14 @@
+{
+  "sound_enabled": true,
+  "audio_capture_device": "plughw:CARD=Processor,DEV=0",
+  "audio_playback_device": "plughw:CARD=Processor,DEV=0",
+  "thresholds": {
+    "fall_aspect": 1.18,
+    "fall_angle": 52,
+    "scream_mult": 3,
+    "scream_hf": 0.24,
+    "fight_dist": 0.55,
+    "fight_score": 2
+  },
+  "scream_profile": "full_level_v2"
+}
